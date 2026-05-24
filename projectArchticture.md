@@ -1,5 +1,6 @@
-
 # Car auction platform
+
+```ts
 
 src/
 ├── app/                          # Next.js ,App-router
@@ -129,3 +130,5 @@ src/
 │   └── globals.css
 ├── i18n/                         # (Optional) ar-SA / en-US dictionary
 └── types/                        # Global shared contracts (User, Role, ErrorResponse)
+
+```
